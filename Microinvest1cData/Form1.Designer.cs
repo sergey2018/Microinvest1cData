@@ -48,6 +48,7 @@
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.buttonFille = new System.Windows.Forms.Button();
             this.buttonSendR1 = new System.Windows.Forms.Button();
             this.buttonLInk = new System.Windows.Forms.Button();
             this.buttSendExiseMicroinves = new System.Windows.Forms.Button();
@@ -58,7 +59,7 @@
             this.buttonEgais = new System.Windows.Forms.Button();
             this.tabPage3 = new System.Windows.Forms.TabPage();
             this.openFileXMl = new System.Windows.Forms.OpenFileDialog();
-            this.buttonFille = new System.Windows.Forms.Button();
+            this.saveFileXml = new System.Windows.Forms.SaveFileDialog();
             this.menuStrip2.SuspendLayout();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
@@ -259,6 +260,16 @@
             this.tabPage2.Text = "Егаис";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
+            // buttonFille
+            // 
+            this.buttonFille.Location = new System.Drawing.Point(192, 22);
+            this.buttonFille.Name = "buttonFille";
+            this.buttonFille.Size = new System.Drawing.Size(109, 56);
+            this.buttonFille.TabIndex = 8;
+            this.buttonFille.Text = "Загрузка алкоголя из файла";
+            this.buttonFille.UseVisualStyleBackColor = true;
+            this.buttonFille.Click += new System.EventHandler(this.buttonFille_Click);
+            // 
             // buttonSendR1
             // 
             this.buttonSendR1.Location = new System.Drawing.Point(381, 138);
@@ -354,15 +365,9 @@
             // 
             this.openFileXMl.Filter = "XML файл|*.xml";
             // 
-            // buttonFille
+            // saveFileXml
             // 
-            this.buttonFille.Location = new System.Drawing.Point(192, 22);
-            this.buttonFille.Name = "buttonFille";
-            this.buttonFille.Size = new System.Drawing.Size(109, 56);
-            this.buttonFille.TabIndex = 8;
-            this.buttonFille.Text = "Загрузка алкоголя из файла";
-            this.buttonFille.UseVisualStyleBackColor = true;
-            this.buttonFille.Click += new System.EventHandler(this.buttonFille_Click);
+            this.saveFileXml.Filter = "XML файл|*.xml";
             // 
             // Form1
             // 
@@ -421,6 +426,7 @@
         private System.Windows.Forms.ToolStripMenuItem единицыИзмеренийToolStripMenuItem;
         private System.Windows.Forms.Button buttonSendR1;
         private System.Windows.Forms.Button buttonFille;
+        private System.Windows.Forms.SaveFileDialog saveFileXml;
     }
 }
 
