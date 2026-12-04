@@ -125,8 +125,9 @@ namespace Microinvest1cData
                 var art = new XElement("Артикул", g.Catalog);
                 var code = new XElement("Код", g.Code);
                 var measure = new XElement("ЕдИзм", g.Measure.Replace(".",""));
+                var catalog2 = new XElement("Каталог2", g.Catalog2);
                 var grouUUId = new XElement("ГруппаССылка",controller.getGroupUUID(g.Groupid));
-                good.Add(name, name2, type, uuid, art,code, measure, grouUUId);
+                good.Add(name, name2, type, uuid, art,code, measure,catalog2, grouUUId);
                 element.Add(good);
             }
 

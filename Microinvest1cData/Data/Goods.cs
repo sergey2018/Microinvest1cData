@@ -52,5 +52,6 @@ namespace Microinvest1cData.Data
 
         public int ID { get; set; }
         public String Catalog { get; set; }
+        public String Catalog2 { get; set; }
     }
 }

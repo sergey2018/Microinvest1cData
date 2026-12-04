@@ -53,7 +53,7 @@ namespace Microinvest1cData
                 app.Application.Workbooks.Add(System.Reflection.Missing.Value);
                 app.Columns.ColumnWidth = 15;
                 //app.Range
-                app.Cells[2, 1] = "Артикул";
+                app.Cells[2, 1] = "Код";
                 app.Cells[2, 2] = "Группа/Родитель";
                 app.Cells[2, 3] = "Наименование";
                 app.Cells[2, 4] = "Базовая единица по классификатору";

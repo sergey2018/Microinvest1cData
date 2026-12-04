@@ -67,6 +67,7 @@ namespace Microinvest1cData
             command.Parameters.AddWithValue("@mark", goods.Mark);
             command.Parameters.AddWithValue("@catalog", goods.Catalog);
             command.Parameters.AddWithValue("@measure", goods.Measure);
+            command.Parameters.AddWithValue("@catalog2", goods.Catalog2);
             SqlNotQuery(command);
             Close();
         }
@@ -453,6 +454,7 @@ namespace Microinvest1cData
                         Code = reader["code"].ToString(),
                         Catalog = reader["catalog"].ToString(),
                         UUid = reader["uuid"].ToString(),
+                        Catalog2 = reader["catalog2"].ToString(),
                         Measure = reader["Measure"].ToString()
                     };
                     list.Add(good);
@@ -1358,7 +1360,7 @@ namespace Microinvest1cData
             SqlNotQuery(new SQLiteCommand
             {
                 CommandText = "CREATE  TABLE  IF NOT EXISTS 'Goods' ('id'	INTEGER,'mid'	INTEGER,'uuid'	TEXT,'Code'	TEXT,'Name'	TEXT,'Name2' TEXT, 'Catalog' TEXT," +
-                "'Groupid'	INTEGER,'type'	INTEGER,'mark'	INTEGER,'Measure' TEXT,PRIMARY KEY('id' AUTOINCREMENT))"
+                "'Groupid'	INTEGER,'type'	INTEGER,'mark'	INTEGER,'Measure' TEXT,'Catalog2' TEXT, PRIMARY KEY('id' AUTOINCREMENT))"
             });
             SqlNotQuery(new SQLiteCommand
             {

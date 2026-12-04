@@ -51,6 +51,7 @@ namespace Microinvest1cData.MSSQL
                     goods.Groupid = int.Parse(reader["Groupid"].ToString());
                     goods.Code = reader["code"].ToString();
                     goods.UUid = Guid.NewGuid().ToString();
+                    goods.Catalog2 = reader["catalog2"].ToString();
                     var catalog3 = reader["Catalog3"].ToString();
                     if (catalog3.IndexOf(" 2 ") == -1)
                     {
